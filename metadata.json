@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Ordering",
+  "description": "A modern coffee ordering application with a menu list, customizable beverage options, shopping cart, and check-out simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
